@@ -1,0 +1,198 @@
+{
+  "schemes": {
+    "original_5cat": {
+      "description": "Original 5-category (1, 2-4, 5-9, 10-19, 20+)",
+      "n_categories": 5,
+      "category_labels": [
+        "very_strong",
+        "strong",
+        "moderate",
+        "weak",
+        "marginal"
+      ],
+      "per_model": {
+        "claude-opus-4-6": {
+          "n": 576,
+          "kappa_quadratic_weighted": 0.41634946528910655,
+          "exact_agreement": 0.4548611111111111
+        },
+        "claude-sonnet-4-6": {
+          "n": 576,
+          "kappa_quadratic_weighted": 0.44256096592263094,
+          "exact_agreement": 0.4409722222222222
+        },
+        "gemini-2.5-flash": {
+          "n": 42,
+          "kappa_quadratic_weighted": 0.3583635422061108,
+          "exact_agreement": 0.38095238095238093
+        },
+        "gemini-2.5-pro": {
+          "n": 23,
+          "kappa_quadratic_weighted": 0.5012048192771085,
+          "exact_agreement": 0.43478260869565216
+        },
+        "gpt-4o": {
+          "n": 563,
+          "kappa_quadratic_weighted": 0.35217422316488733,
+          "exact_agreement": 0.4227353463587922
+        },
+        "o3-mini": {
+          "n": 576,
+          "kappa_quadratic_weighted": 0.4196162024844914,
+          "exact_agreement": 0.4670138888888889
+        }
+      },
+      "pooled": {
+        "n": 2356,
+        "kappa_quadratic_weighted": 0.40792278048302344,
+        "exact_agreement": 0.44524617996604415
+      }
+    },
+    "alt1_3cat": {
+      "description": "3-category (1-10, 11-50, 51+)",
+      "n_categories": 3,
+      "category_labels": [
+        "strong",
+        "moderate",
+        "weak"
+      ],
+      "per_model": {
+        "claude-opus-4-6": {
+          "n": 576,
+          "kappa_quadratic_weighted": 0.4519505233111323,
+          "exact_agreement": 0.6215277777777778
+        },
+        "claude-sonnet-4-6": {
+          "n": 576,
+          "kappa_quadratic_weighted": 0.4058229963365255,
+          "exact_agreement": 0.609375
+        },
+        "gemini-2.5-flash": {
+          "n": 42,
+          "kappa_quadratic_weighted": 0.40937499999999993,
+          "exact_agreement": 0.6428571428571429
+        },
+        "gemini-2.5-pro": {
+          "n": 23,
+          "kappa_quadratic_weighted": -0.0539083557951483,
+          "exact_agreement": 0.6521739130434783
+        },
+        "gpt-4o": {
+          "n": 563,
+          "kappa_quadratic_weighted": 0.45898826274967386,
+          "exact_agreement": 0.6483126110124334
+        },
+        "o3-mini": {
+          "n": 576,
+          "kappa_quadratic_weighted": 0.4264640802478241,
+          "exact_agreement": 0.6041666666666666
+        }
+      },
+      "pooled": {
+        "n": 2356,
+        "kappa_quadratic_weighted": 0.4319972771266656,
+        "exact_agreement": 0.6213921901528013
+      }
+    },
+    "alt2_4cat": {
+      "description": "4-category (1-5, 6-20, 21-100, 101+)",
+      "n_categories": 4,
+      "category_labels": [
+        "very_strong",
+        "strong",
+        "moderate",
+        "weak"
+      ],
+      "per_model": {
+        "claude-opus-4-6": {
+          "n": 576,
+          "kappa_quadratic_weighted": 0.4335491089267163,
+          "exact_agreement": 0.546875
+        },
+        "claude-sonnet-4-6": {
+          "n": 576,
+          "kappa_quadratic_weighted": 0.4057664114676658,
+          "exact_agreement": 0.5190972222222222
+        },
+        "gemini-2.5-flash": {
+          "n": 42,
+          "kappa_quadratic_weighted": 0.37313432835820903,
+          "exact_agreement": 0.5476190476190477
+        },
+        "gemini-2.5-pro": {
+          "n": 23,
+          "kappa_quadratic_weighted": 0.2812499999999999,
+          "exact_agreement": 0.5217391304347826
+        },
+        "gpt-4o": {
+          "n": 563,
+          "kappa_quadratic_weighted": 0.4239644100755212,
+          "exact_agreement": 0.5470692717584369
+        },
+        "o3-mini": {
+          "n": 576,
+          "kappa_quadratic_weighted": 0.38428184281842814,
+          "exact_agreement": 0.5190972222222222
+        }
+      },
+      "pooled": {
+        "n": 2356,
+        "kappa_quadratic_weighted": 0.41075739062201566,
+        "exact_agreement": 0.533106960950764
+      }
+    },
+    "quartile_based": {
+      "description": "Quartile-based (Q1<5, Q2<9, Q3<17, Q4>=17)",
+      "n_categories": 4,
+      "category_labels": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "per_model": {
+        "claude-opus-4-6": {
+          "n": 576,
+          "kappa_quadratic_weighted": 0.4094262572479299,
+          "exact_agreement": 0.4635416666666667
+        },
+        "claude-sonnet-4-6": {
+          "n": 576,
+          "kappa_quadratic_weighted": 0.4648502642395772,
+          "exact_agreement": 0.4496527777777778
+        },
+        "gemini-2.5-flash": {
+          "n": 42,
+          "kappa_quadratic_weighted": 0.2978723404255318,
+          "exact_agreement": 0.3333333333333333
+        },
+        "gemini-2.5-pro": {
+          "n": 23,
+          "kappa_quadratic_weighted": 0.5359160613397901,
+          "exact_agreement": 0.43478260869565216
+        },
+        "gpt-4o": {
+          "n": 563,
+          "kappa_quadratic_weighted": 0.3697308264275485,
+          "exact_agreement": 0.4369449378330373
+        },
+        "o3-mini": {
+          "n": 576,
+          "kappa_quadratic_weighted": 0.4272896843198828,
+          "exact_agreement": 0.4739583333333333
+        }
+      },
+      "pooled": {
+        "n": 2356,
+        "kappa_quadratic_weighted": 0.4170591844506163,
+        "exact_agreement": 0.45373514431239387
+      }
+    }
+  },
+  "timestamp": "2026-02-25T23:58:28.435481+00:00",
+  "quartile_boundaries": {
+    "q25": 5.0,
+    "q50": 9.0,
+    "q75": 17.387500286102295
+  }
+}

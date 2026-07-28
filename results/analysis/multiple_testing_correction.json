@@ -1,0 +1,369 @@
+{
+  "timestamp": "2026-02-26T00:00:09.135751+00:00",
+  "n_tests": 36,
+  "alpha": 0.05,
+  "n_significant_before_correction": 15,
+  "n_significant_after_holm_bonferroni": 11,
+  "tests": [
+    {
+      "comparison": "vendor: anthropic vs openai",
+      "test": "pitman_morgan_variance",
+      "p_value": 9.638879662204506e-09,
+      "rank": 1,
+      "holm_adjusted_alpha": 0.001388888888888889,
+      "significant_before_correction": true,
+      "significant_after_holm": true,
+      "bonferroni_p": 3.469996678393622e-07
+    },
+    {
+      "comparison": "claude-sonnet-4-6 vs o3-mini",
+      "test": "pitman_morgan_variance",
+      "p_value": 3.5471486948711546e-08,
+      "rank": 2,
+      "holm_adjusted_alpha": 0.0014285714285714286,
+      "significant_before_correction": true,
+      "significant_after_holm": true,
+      "bonferroni_p": 1.2769735301536157e-06
+    },
+    {
+      "comparison": "claude-sonnet-4-6 vs gemini-2.5-pro",
+      "test": "pitman_morgan_variance",
+      "p_value": 6.177794960395982e-08,
+      "rank": 3,
+      "holm_adjusted_alpha": 0.0014705882352941176,
+      "significant_before_correction": true,
+      "significant_after_holm": true,
+      "bonferroni_p": 2.2240061857425537e-06
+    },
+    {
+      "comparison": "claude-opus-4-6 vs gemini-2.5-pro",
+      "test": "pitman_morgan_variance",
+      "p_value": 2.646764047731725e-07,
+      "rank": 4,
+      "holm_adjusted_alpha": 0.0015151515151515152,
+      "significant_before_correction": true,
+      "significant_after_holm": true,
+      "bonferroni_p": 9.528350571834211e-06
+    },
+    {
+      "comparison": "vendor: google vs openai",
+      "test": "pitman_morgan_variance",
+      "p_value": 6.116254315077043e-07,
+      "rank": 5,
+      "holm_adjusted_alpha": 0.0015625,
+      "significant_before_correction": true,
+      "significant_after_holm": true,
+      "bonferroni_p": 2.2018515534277355e-05
+    },
+    {
+      "comparison": "claude-opus-4-6 vs o3-mini",
+      "test": "pitman_morgan_variance",
+      "p_value": 2.7237977908113503e-06,
+      "rank": 6,
+      "holm_adjusted_alpha": 0.0016129032258064516,
+      "significant_before_correction": true,
+      "significant_after_holm": true,
+      "bonferroni_p": 9.805672046920861e-05
+    },
+    {
+      "comparison": "gpt-4o vs o3-mini",
+      "test": "paired_t_bias",
+      "p_value": 3.5112868772557704e-06,
+      "rank": 7,
+      "holm_adjusted_alpha": 0.0016666666666666668,
+      "significant_before_correction": true,
+      "significant_after_holm": true,
+      "bonferroni_p": 0.00012640632758120773
+    },
+    {
+      "comparison": "gemini-2.5-pro vs o3-mini",
+      "test": "pitman_morgan_variance",
+      "p_value": 4.205389722409199e-06,
+      "rank": 8,
+      "holm_adjusted_alpha": 0.001724137931034483,
+      "significant_before_correction": true,
+      "significant_after_holm": true,
+      "bonferroni_p": 0.00015139403000673118
+    },
+    {
+      "comparison": "vendor: anthropic vs google",
+      "test": "pitman_morgan_variance",
+      "p_value": 4.616038724170049e-06,
+      "rank": 9,
+      "holm_adjusted_alpha": 0.0017857142857142859,
+      "significant_before_correction": true,
+      "significant_after_holm": true,
+      "bonferroni_p": 0.00016617739407012177
+    },
+    {
+      "comparison": "claude-sonnet-4-6 vs gpt-4o",
+      "test": "pitman_morgan_variance",
+      "p_value": 5.787471122907756e-05,
+      "rank": 10,
+      "holm_adjusted_alpha": 0.001851851851851852,
+      "significant_before_correction": true,
+      "significant_after_holm": true,
+      "bonferroni_p": 0.0020834896042467924
+    },
+    {
+      "comparison": "claude-opus-4-6 vs gpt-4o",
+      "test": "pitman_morgan_variance",
+      "p_value": 0.0001324572731278289,
+      "rank": 11,
+      "holm_adjusted_alpha": 0.0019230769230769232,
+      "significant_before_correction": true,
+      "significant_after_holm": true,
+      "bonferroni_p": 0.00476846183260184
+    },
+    {
+      "comparison": "gemini-2.5-flash vs o3-mini",
+      "test": "pitman_morgan_variance",
+      "p_value": 0.0033417562040162674,
+      "rank": 12,
+      "holm_adjusted_alpha": 0.002,
+      "significant_before_correction": true,
+      "significant_after_holm": false,
+      "bonferroni_p": 0.12030322334458562
+    },
+    {
+      "comparison": "claude-sonnet-4-6 vs gemini-2.5-flash",
+      "test": "pitman_morgan_variance",
+      "p_value": 0.019396566165232564,
+      "rank": 13,
+      "holm_adjusted_alpha": 0.0020833333333333333,
+      "significant_before_correction": true,
+      "significant_after_holm": false,
+      "bonferroni_p": 0.6982763819483723
+    },
+    {
+      "comparison": "claude-opus-4-6 vs gpt-4o",
+      "test": "paired_t_bias",
+      "p_value": 0.02310178056359291,
+      "rank": 14,
+      "holm_adjusted_alpha": 0.002173913043478261,
+      "significant_before_correction": true,
+      "significant_after_holm": false,
+      "bonferroni_p": 0.8316641002893448
+    },
+    {
+      "comparison": "claude-sonnet-4-6 vs gpt-4o",
+      "test": "paired_t_bias",
+      "p_value": 0.023323476314544678,
+      "rank": 15,
+      "holm_adjusted_alpha": 0.002272727272727273,
+      "significant_before_correction": true,
+      "significant_after_holm": false,
+      "bonferroni_p": 0.8396451473236084
+    },
+    {
+      "comparison": "gemini-2.5-flash vs o3-mini",
+      "test": "paired_t_bias",
+      "p_value": 0.06855949014425278,
+      "rank": 16,
+      "holm_adjusted_alpha": 0.002380952380952381,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "claude-sonnet-4-6 vs o3-mini",
+      "test": "paired_t_bias",
+      "p_value": 0.06864164769649506,
+      "rank": 17,
+      "holm_adjusted_alpha": 0.0025,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "gemini-2.5-pro vs gpt-4o",
+      "test": "pitman_morgan_variance",
+      "p_value": 0.0730444668465458,
+      "rank": 18,
+      "holm_adjusted_alpha": 0.002631578947368421,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "claude-opus-4-6 vs gemini-2.5-flash",
+      "test": "pitman_morgan_variance",
+      "p_value": 0.07990060727306617,
+      "rank": 19,
+      "holm_adjusted_alpha": 0.002777777777777778,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "claude-opus-4-6 vs o3-mini",
+      "test": "paired_t_bias",
+      "p_value": 0.09690063446760178,
+      "rank": 20,
+      "holm_adjusted_alpha": 0.0029411764705882353,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "claude-opus-4-6 vs gemini-2.5-flash",
+      "test": "paired_t_bias",
+      "p_value": 0.1111084595322609,
+      "rank": 21,
+      "holm_adjusted_alpha": 0.003125,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "gemini-2.5-flash vs gpt-4o",
+      "test": "paired_t_bias",
+      "p_value": 0.15693624317646027,
+      "rank": 22,
+      "holm_adjusted_alpha": 0.0033333333333333335,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "claude-opus-4-6 vs claude-sonnet-4-6",
+      "test": "pitman_morgan_variance",
+      "p_value": 0.1635885019912936,
+      "rank": 23,
+      "holm_adjusted_alpha": 0.0035714285714285718,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "gemini-2.5-flash vs gemini-2.5-pro",
+      "test": "paired_t_bias",
+      "p_value": 0.20915699005126953,
+      "rank": 24,
+      "holm_adjusted_alpha": 0.0038461538461538464,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "claude-sonnet-4-6 vs gemini-2.5-flash",
+      "test": "paired_t_bias",
+      "p_value": 0.2216925024986267,
+      "rank": 25,
+      "holm_adjusted_alpha": 0.004166666666666667,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "claude-opus-4-6 vs gemini-2.5-pro",
+      "test": "paired_t_bias",
+      "p_value": 0.28277772665023804,
+      "rank": 26,
+      "holm_adjusted_alpha": 0.004545454545454546,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "claude-sonnet-4-6 vs gemini-2.5-pro",
+      "test": "paired_t_bias",
+      "p_value": 0.3503025472164154,
+      "rank": 27,
+      "holm_adjusted_alpha": 0.005,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "gemini-2.5-flash vs gemini-2.5-pro",
+      "test": "pitman_morgan_variance",
+      "p_value": 0.46182242480550206,
+      "rank": 28,
+      "holm_adjusted_alpha": 0.005555555555555556,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "gemini-2.5-flash vs gpt-4o",
+      "test": "pitman_morgan_variance",
+      "p_value": 0.529109382209718,
+      "rank": 29,
+      "holm_adjusted_alpha": 0.00625,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "vendor: anthropic vs openai",
+      "test": "paired_t_bias",
+      "p_value": 0.6701837778091431,
+      "rank": 30,
+      "holm_adjusted_alpha": 0.0071428571428571435,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "claude-opus-4-6 vs claude-sonnet-4-6",
+      "test": "paired_t_bias",
+      "p_value": 0.6899191737174988,
+      "rank": 31,
+      "holm_adjusted_alpha": 0.008333333333333333,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "vendor: google vs openai",
+      "test": "paired_t_bias",
+      "p_value": 0.7647791504859924,
+      "rank": 32,
+      "holm_adjusted_alpha": 0.01,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "gemini-2.5-pro vs o3-mini",
+      "test": "paired_t_bias",
+      "p_value": 0.777701199054718,
+      "rank": 33,
+      "holm_adjusted_alpha": 0.0125,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "gemini-2.5-pro vs gpt-4o",
+      "test": "paired_t_bias",
+      "p_value": 0.7907848954200745,
+      "rank": 34,
+      "holm_adjusted_alpha": 0.016666666666666666,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "vendor: anthropic vs google",
+      "test": "paired_t_bias",
+      "p_value": 0.8882419466972351,
+      "rank": 35,
+      "holm_adjusted_alpha": 0.025,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    },
+    {
+      "comparison": "gpt-4o vs o3-mini",
+      "test": "pitman_morgan_variance",
+      "p_value": 0.8983356269193228,
+      "rank": 36,
+      "holm_adjusted_alpha": 0.05,
+      "significant_before_correction": false,
+      "significant_after_holm": false,
+      "bonferroni_p": 1.0
+    }
+  ]
+}

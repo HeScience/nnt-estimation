@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-02-26T00:01:20.528271+00:00",
+  "severity": "weak",
+  "narrative_recommendation": "Limited evidence of contamination. Current framing largely holds. Include contamination analysis as robustness check in supplement.",
+  "evidence_points": [],
+  "n_evidence_points": 0,
+  "decision_gate": {
+    "scenario": "weak",
+    "action": "Current framing holds, contamination becomes robustness check"
+  },
+  "sub_analysis_paths": {
+    "temporal_holdout": "C:\\Users\\Shuha\\projects\\significancelab\\projects\\nnt-estimation\\analysis\\contamination\\temporal_holdout.json",
+    "rarity_stratification": "C:\\Users\\Shuha\\projects\\significancelab\\projects\\nnt-estimation\\analysis\\contamination\\rarity_stratification.json",
+    "verbatim_recall": "C:\\Users\\Shuha\\projects\\significancelab\\projects\\nnt-estimation\\analysis\\contamination\\verbatim_recall.json",
+    "differential_contamination": "C:\\Users\\Shuha\\projects\\significancelab\\projects\\nnt-estimation\\analysis\\contamination\\differential_contamination.json"
+  }
+}

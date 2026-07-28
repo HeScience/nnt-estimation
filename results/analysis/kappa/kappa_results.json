@@ -1,0 +1,310 @@
+{
+  "per_model": {
+    "claude-opus-4-6": {
+      "n": 576,
+      "kappa_quadratic_weighted": 0.41634946528910655,
+      "exact_agreement": 0.4548611111111111,
+      "within_one_agreement": 0.8229166666666666,
+      "confusion_matrix": [
+        [
+          0,
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          44,
+          40,
+          11,
+          27
+        ],
+        [
+          0,
+          37,
+          76,
+          36,
+          23
+        ],
+        [
+          1,
+          13,
+          47,
+          53,
+          33
+        ],
+        [
+          0,
+          7,
+          16,
+          18,
+          89
+        ]
+      ],
+      "category_labels": [
+        "very_strong",
+        "strong",
+        "moderate",
+        "weak",
+        "marginal"
+      ]
+    },
+    "claude-sonnet-4-6": {
+      "n": 576,
+      "kappa_quadratic_weighted": 0.44256096592263094,
+      "exact_agreement": 0.4409722222222222,
+      "within_one_agreement": 0.84375,
+      "confusion_matrix": [
+        [
+          0,
+          1,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          34,
+          66,
+          7,
+          15
+        ],
+        [
+          0,
+          30,
+          95,
+          23,
+          24
+        ],
+        [
+          1,
+          9,
+          55,
+          46,
+          36
+        ],
+        [
+          2,
+          7,
+          21,
+          21,
+          79
+        ]
+      ],
+      "category_labels": [
+        "very_strong",
+        "strong",
+        "moderate",
+        "weak",
+        "marginal"
+      ]
+    },
+    "gemini-2.5-flash": {
+      "n": 42,
+      "kappa_quadratic_weighted": 0.3583635422061108,
+      "exact_agreement": 0.38095238095238093,
+      "within_one_agreement": 0.8571428571428571,
+      "confusion_matrix": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          9,
+          6,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          7,
+          4,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          4
+        ]
+      ],
+      "category_labels": [
+        "very_strong",
+        "strong",
+        "moderate",
+        "weak",
+        "marginal"
+      ]
+    },
+    "gemini-2.5-pro": {
+      "n": 23,
+      "kappa_quadratic_weighted": 0.5012048192771085,
+      "exact_agreement": 0.43478260869565216,
+      "within_one_agreement": 0.8695652173913043,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          4,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2
+        ]
+      ],
+      "category_labels": [
+        "very_strong",
+        "strong",
+        "moderate",
+        "weak",
+        "marginal"
+      ]
+    },
+    "gpt-4o": {
+      "n": 563,
+      "kappa_quadratic_weighted": 0.35217422316488733,
+      "exact_agreement": 0.4227353463587922,
+      "within_one_agreement": 0.7975133214920072,
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          40,
+          27,
+          34,
+          20
+        ],
+        [
+          1,
+          22,
+          59,
+          64,
+          23
+        ],
+        [
+          3,
+          9,
+          29,
+          64,
+          36
+        ],
+        [
+          2,
+          4,
+          15,
+          32,
+          74
+        ]
+      ],
+      "category_labels": [
+        "very_strong",
+        "strong",
+        "moderate",
+        "weak",
+        "marginal"
+      ]
+    },
+    "o3-mini": {
+      "n": 576,
+      "kappa_quadratic_weighted": 0.4196162024844914,
+      "exact_agreement": 0.4670138888888889,
+      "within_one_agreement": 0.8246527777777778,
+      "confusion_matrix": [
+        [
+          0,
+          1,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          36,
+          36,
+          28,
+          22
+        ],
+        [
+          0,
+          16,
+          83,
+          46,
+          27
+        ],
+        [
+          1,
+          7,
+          31,
+          61,
+          47
+        ],
+        [
+          0,
+          6,
+          6,
+          29,
+          89
+        ]
+      ],
+      "category_labels": [
+        "very_strong",
+        "strong",
+        "moderate",
+        "weak",
+        "marginal"
+      ]
+    }
+  },
+  "pooled": {
+    "n": 2356,
+    "kappa_quadratic_weighted": 0.40792278048302344,
+    "exact_agreement": 0.44524617996604415,
+    "within_one_agreement": 0.8234295415959253
+  }
+}

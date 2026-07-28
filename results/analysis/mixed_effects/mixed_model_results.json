@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-04-11T00:00:00+00:00",
+  "scale": "signed ARR difference (estimated - reference)",
+  "fixed_effects": {
+    "intercept": 0.02516386415283364,
+    "intercept_se": 0.006815707752739647,
+    "intercept_pvalue": 0.00022246265772490374
+  },
+  "variance_components": {
+    "pair_variance": 0.025485739201110986,
+    "model_variance": 0.00029902366272747434,
+    "residual_variance": 0.0048622922062461875,
+    "total_variance": 0.03064705507008465
+  },
+  "variance_proportions": {
+    "pair_proportion": 0.8315885210774542,
+    "model_proportion": 0.009757011303162984,
+    "residual_proportion": 0.15865446761938284
+  },
+  "model_fit": {
+    "n_observations": 2356,
+    "n_pairs": 576,
+    "n_models": 6,
+    "log_likelihood": 1979.0192578853876,
+    "converged": true
+  }
+}

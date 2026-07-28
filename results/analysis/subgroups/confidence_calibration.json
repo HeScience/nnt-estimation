@@ -1,0 +1,134 @@
+{
+  "overall": {
+    "high": {
+      "n": 561,
+      "mae_arr": 0.13274885382294313,
+      "median_ae_arr": 0.07142857142857142,
+      "mae_arr_pct_points": 13.274885382294313,
+      "median_ae_arr_pct_points": 7.142857142857142,
+      "sd_abs_error": 0.17891604637105554
+    },
+    "medium": {
+      "n": 1356,
+      "mae_arr": 0.09490186806832125,
+      "median_ae_arr": 0.051583782071586946,
+      "mae_arr_pct_points": 9.490186806832126,
+      "median_ae_arr_pct_points": 5.1583782071586946,
+      "sd_abs_error": 0.11461754508936764
+    },
+    "low": {
+      "n": 439,
+      "mae_arr": 0.14041717391995112,
+      "median_ae_arr": 0.09285714285714285,
+      "mae_arr_pct_points": 14.041717391995112,
+      "median_ae_arr_pct_points": 9.285714285714285,
+      "sd_abs_error": 0.15727773235503645
+    }
+  },
+  "per_model": {
+    "claude-opus-4-6": {
+      "high": {
+        "n": 178,
+        "mae_arr": 0.10996309706212726,
+        "mae_arr_pct_points": 10.996309706212726
+      },
+      "medium": {
+        "n": 265,
+        "mae_arr": 0.09435422264423216,
+        "mae_arr_pct_points": 9.435422264423215
+      },
+      "low": {
+        "n": 133,
+        "mae_arr": 0.14186531379115988,
+        "mae_arr_pct_points": 14.186531379115989
+      }
+    },
+    "claude-sonnet-4-6": {
+      "high": {
+        "n": 84,
+        "mae_arr": 0.11801375922695197,
+        "mae_arr_pct_points": 11.801375922695197
+      },
+      "medium": {
+        "n": 313,
+        "mae_arr": 0.09518994705214975,
+        "mae_arr_pct_points": 9.518994705214975
+      },
+      "low": {
+        "n": 179,
+        "mae_arr": 0.13414954207358362,
+        "mae_arr_pct_points": 13.414954207358361
+      }
+    },
+    "gemini-2.5-flash": {
+      "high": {
+        "n": 38,
+        "mae_arr": 0.18049810757306387,
+        "mae_arr_pct_points": 18.049810757306386
+      },
+      "medium": {
+        "n": 4,
+        "mae_arr": 0.041505531505531504,
+        "mae_arr_pct_points": 4.150553150553151
+      },
+      "low": {
+        "n": 0,
+        "mae": null
+      }
+    },
+    "gemini-2.5-pro": {
+      "high": {
+        "n": 21,
+        "mae_arr": 0.21328820189813663,
+        "mae_arr_pct_points": 21.328820189813662
+      },
+      "medium": {
+        "n": 0,
+        "mae": null
+      },
+      "low": {
+        "n": 2,
+        "mae": null
+      }
+    },
+    "gpt-4o": {
+      "high": {
+        "n": 115,
+        "mae_arr": 0.17181554614048133,
+        "mae_arr_pct_points": 17.18155461404813
+      },
+      "medium": {
+        "n": 415,
+        "mae_arr": 0.09589148842692469,
+        "mae_arr_pct_points": 9.589148842692468
+      },
+      "low": {
+        "n": 33,
+        "mae_arr": 0.17442614690419886,
+        "mae_arr_pct_points": 17.442614690419887
+      }
+    },
+    "o3-mini": {
+      "high": {
+        "n": 125,
+        "mae_arr": 0.11111001447004665,
+        "mae_arr_pct_points": 11.111001447004664
+      },
+      "medium": {
+        "n": 359,
+        "mae_arr": 0.09450590765850508,
+        "mae_arr_pct_points": 9.450590765850508
+      },
+      "low": {
+        "n": 92,
+        "mae_arr": 0.13759606413197173,
+        "mae_arr_pct_points": 13.759606413197172
+      }
+    }
+  },
+  "kruskal_wallis": {
+    "statistic": 49.242671876209066,
+    "p_value": 2.0281014007118442e-11,
+    "n_groups": 3
+  }
+}

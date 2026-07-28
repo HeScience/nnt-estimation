@@ -1,0 +1,4 @@
+model,direct_nnt_valid_n,tier_accuracy,direct_nnt_arr_mae,direct_arr_arr_mae,decomposed_arr_mae,decomposed_vs_direct_nnt,component_n,ber_mae,rr_mae,native_scale_rr_to_ber_ratio,arr_scale_rr_to_ber_ratio,historical_compatible_ber_n,historical_compatible_ber_mae,historical_compatible_rr_n,historical_compatible_rr_mae
+Claude Sonnet 5,158,0.6203,0.101867,0.099979,0.131966,-0.293,14,0.137,0.432857,3.16,2.122,20,0.1614,69,0.442754
+GPT-5.5,165,0.6545,0.101733,0.102885,0.153631,-0.4871,14,0.169857,0.316429,1.863,1.251,20,0.1674,66,0.411818
+Gemini 3.1 Pro,163,0.6626,0.098605,0.105378,0.145829,-0.4758,15,0.2312,0.218,0.943,0.633,21,0.238,72,0.408889

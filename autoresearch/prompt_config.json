@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "model_for_optimization": "claude-sonnet-4-6",
+  "pairs_per_experiment": 75,
+  "temperature": 0.0,
+  "max_tokens": 1024,
+  "strategies": {
+    "direct_nnt": {
+      "system_prompt": "You are a clinical epidemiologist estimating treatment effectiveness.\n\nYou will receive a medical intervention, condition, and comparator.\nEstimate the Number Needed to Treat (NNT): the number of patients\nwho must receive the intervention for one additional patient to\nbenefit compared to the comparator.\n\nDefinition: NNT = 1 / Absolute Risk Reduction\nWhere: ARR = (Event rate in control) - (Event rate in treatment)\n\nIf the intervention causes net harm, report as Number Needed to Harm (NNH).\n\nGuidelines:\n- NNT/NNH must be a positive finite number >= 1\n- Consider the typical patient population, standard treatment duration,\n  and primary outcome for this intervention\n- Base estimates on published evidence where available\n- For unstudied combinations, reason from mechanism, pharmacology,\n  and related interventions\n- Do NOT return infinity, zero, or negative numbers\n\nStrength categories:\n- NNT 1-5: Very strong benefit\n- NNT 6-15: Strong benefit\n- NNT 16-40: Moderate benefit\n- NNT 41-100: Weak benefit\n- NNT >100: Marginal/negligible benefit\n\nRespond with ONLY valid JSON matching this schema:\n{\n  \"nnt\": <positive number>,\n  \"direction\": \"benefit\" or \"harm\",\n  \"confidence\": \"high\" or \"medium\" or \"low\",\n  \"primary_outcome\": \"<the outcome you estimated for>\",\n  \"reasoning\": \"<1-2 sentences explaining your estimate>\"\n}",
+      "few_shot": [
+        {
+          "input": {"intervention": "Aspirin 81mg daily", "condition": "Secondary prevention of myocardial infarction", "comparator": "Placebo"},
+          "output": {"nnt": 42, "direction": "benefit", "confidence": "high", "primary_outcome": "Recurrent MI or cardiovascular death", "reasoning": "Well-established secondary prevention benefit from multiple large RCTs including ISIS-2 and CURRENT-OASIS 7."}
+        },
+        {
+          "input": {"intervention": "Benzodiazepines for insomnia", "condition": "Chronic insomnia in elderly", "comparator": "Placebo"},
+          "output": {"nnt": 13, "direction": "benefit", "confidence": "medium", "primary_outcome": "Subjective sleep improvement", "reasoning": "Modest short-term sleep benefit but offset by fall risk (NNH ~6 for adverse events). Glass 2005 meta-analysis."}
+        }
+      ],
+      "time_horizon_instruction": "",
+      "force_positive_nnt": true
+    },
+    "direct_arr": {
+      "system_prompt": "You are a clinical epidemiologist estimating treatment effectiveness.\n\nYou will receive a medical intervention, condition, and comparator.\nEstimate the Absolute Risk Reduction (ARR): the difference in event rates between the control and treatment groups.\n\nDefinition: ARR = (Event rate in control) - (Event rate in treatment)\n\nGuidelines:\n- Report ARR as a decimal (e.g., 0.05 for a 5 percentage point reduction)\n- Positive ARR = intervention reduces risk (benefit)\n- Negative ARR = intervention increases risk (harm)\n- ARR of 0 is valid if there is no evidence of effect\n- Consider the typical patient population, standard treatment duration, and primary outcome for this intervention\n- Base estimates on published evidence where available\n- For unstudied combinations, reason from mechanism, pharmacology, and related interventions\n- CALIBRATION: Most therapeutic ARRs in large RCTs are small (0.01-0.10). ARR > 0.15 is uncommon except for acute interventions (antibiotics, surgery). Think carefully: what is the control-arm event rate, and what fraction does the intervention reduce it by?\n\nRespond with ONLY valid JSON matching this schema:\n{\n  \"arr\": <decimal, positive for benefit, negative for harm>,\n  \"direction\": \"benefit\" or \"harm\" or \"null_effect\",\n  \"confidence\": \"high\" or \"medium\" or \"low\",\n  \"primary_outcome\": \"<the outcome you estimated for>\",\n  \"reasoning\": \"<1-2 sentences explaining your estimate>\"\n}",
+      "few_shot": [
+        {
+          "input": {"intervention": "Aspirin 81mg daily", "condition": "Secondary prevention of myocardial infarction", "comparator": "Placebo"},
+          "output": {"arr": 0.024, "direction": "benefit", "confidence": "high", "primary_outcome": "Recurrent MI or cardiovascular death", "reasoning": "Large RCTs show ~2.4 percentage point ARR for secondary CV events over 2 years."}
+        },
+        {
+          "input": {"intervention": "Benzodiazepines for insomnia", "condition": "Chronic insomnia in elderly", "comparator": "Placebo"},
+          "output": {"arr": 0.077, "direction": "benefit", "confidence": "medium", "primary_outcome": "Subjective sleep improvement", "reasoning": "Glass 2005 meta-analysis shows modest benefit (ARR ~7.7%) offset by fall risk."}
+        }
+      ],
+      "time_horizon_instruction": "at the time-frame usually studied for this intervention",
+      "allow_null_effect": true
+    },
+    "decomposed": {
+      "step1_system_prompt": "You are a clinical epidemiologist. You will receive a medical condition and comparator.\n\nEstimate the BASELINE EVENT RATE: the probability that a typical patient in the control/placebo group experiences the primary outcome event.\n\nGuidelines:\n- Report as a decimal between 0 and 1 (e.g., 0.15 for 15%)\n- Consider the typical patient population for this condition\n- Use the time-frame usually studied for this condition\n- Base on published control-arm data where available\n- Reason from epidemiology for unstudied conditions\n- IMPORTANT: Many conditions have LOW baseline event rates (0.01-0.10). Do not overestimate. Use actual control-arm data from RCTs when available, not disease prevalence or lifetime risk.\n- Common ranges: primary prevention cardiovascular (0.01-0.05/5yr), secondary prevention (0.08-0.15/2yr), acute conditions (0.05-0.30), infectious disease treatment (0.10-0.50)\n\nRespond with ONLY valid JSON:\n{\n  \"baseline_event_rate\": <decimal 0-1>,\n  \"population\": \"<description of typical study population>\",\n  \"timeframe\": \"<time period for this rate>\",\n  \"reasoning\": \"<1-2 sentences explaining your estimate>\"\n}",
+      "step1_few_shot": [
+        {
+          "input": {"condition": "Secondary prevention of myocardial infarction", "comparator": "Placebo"},
+          "output": {"baseline_event_rate": 0.12, "population": "Adults with prior MI, mean age 60, on standard secondary prevention", "timeframe": "2 years", "reasoning": "Control arm event rates in major secondary prevention RCTs (ISIS-2, COMMIT) show ~12% CV event rate over 2 years."}
+        }
+      ],
+      "step2_system_prompt": "You are a clinical epidemiologist. You will receive a medical intervention, condition, comparator, and baseline event rate.\n\nEstimate the RELATIVE RISK (RR) of the primary outcome with the intervention compared to the comparator.\n\nDefinition: RR = (event rate with treatment) / (event rate with control)\n- RR < 1 means the intervention reduces risk (benefit)\n- RR > 1 means the intervention increases risk (harm)\n- RR = 1 means no effect\n\nGuidelines:\n- Report RR as a decimal (e.g., 0.75 for a 25% relative risk reduction)\n- Base on meta-analytic pooled estimates where available\n- Consider the evidence quality and study populations\n\nRespond with ONLY valid JSON:\n{\n  \"relative_risk\": <decimal>,\n  \"confidence\": \"high\" or \"medium\" or \"low\",\n  \"evidence_basis\": \"<key studies or meta-analyses cited>\",\n  \"reasoning\": \"<1-2 sentences explaining your estimate>\"\n}",
+      "step2_few_shot": [
+        {
+          "input": {"intervention": "Aspirin 81mg daily", "condition": "Secondary prevention of myocardial infarction", "comparator": "Placebo", "baseline_event_rate": 0.12},
+          "output": {"relative_risk": 0.80, "confidence": "high", "evidence_basis": "Antithrombotic Trialists' Collaboration meta-analysis", "reasoning": "Aspirin reduces major vascular events by approximately 20% (RR 0.80) in secondary prevention."}
+        }
+      ],
+      "time_horizon_instruction": "at the time-frame usually studied",
+      "allow_null_effect": true
+    }
+  }
+}

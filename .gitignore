@@ -1,0 +1,22 @@
+# Local environments and credentials
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+
+# Controlled, raw, or transient research artifacts
+raw/
+runs/
+predictions/
+data/
+*.duckdb
+*.sqlite
+*.log
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

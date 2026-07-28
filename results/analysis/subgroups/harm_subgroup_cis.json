@@ -1,0 +1,66 @@
+{
+  "timestamp": "2026-02-26T00:00:09.136590+00:00",
+  "n": 135,
+  "n_unique_pairs": 65,
+  "n_models": 6,
+  "mean_log_diff": {
+    "point": 0.53427654504776,
+    "ci_95": [
+      0.3254782919309713,
+      0.7659171221000544
+    ]
+  },
+  "direction_agreement": {
+    "point": 0.4222222222222222,
+    "ci_95": [
+      0.3333333333333333,
+      0.4962962962962963
+    ]
+  },
+  "kappa_quadratic_weighted": {
+    "point": 0.31257344300822576,
+    "ci_95": [
+      0.18042654662376514,
+      0.4429418059551714
+    ]
+  },
+  "mult_bias": 1.70621342708809,
+  "per_model": {
+    "claude-opus-4-6": {
+      "n": 48,
+      "mean_log_diff": 0.47098731994628906,
+      "sd_log_diff": 1.2991459369659424,
+      "mult_bias": 1.6015746593475342,
+      "direction_agreement": 0.5
+    },
+    "claude-sonnet-4-6": {
+      "n": 36,
+      "mean_log_diff": 1.0750404596328735,
+      "sd_log_diff": 1.5970649719238281,
+      "mult_bias": 2.9301114082336426,
+      "direction_agreement": 0.3333333333333333
+    },
+    "gemini-2.5-flash": {
+      "n": 4,
+      "note": "too few"
+    },
+    "gemini-2.5-pro": {
+      "n": 2,
+      "note": "too few"
+    },
+    "gpt-4o": {
+      "n": 26,
+      "mean_log_diff": 0.21003463864326477,
+      "sd_log_diff": 1.0735785961151123,
+      "mult_bias": 1.2337207794189453,
+      "direction_agreement": 0.38461538461538464
+    },
+    "o3-mini": {
+      "n": 19,
+      "mean_log_diff": 0.2700999677181244,
+      "sd_log_diff": 1.0424420833587646,
+      "mult_bias": 1.3100954294204712,
+      "direction_agreement": 0.42105263157894735
+    }
+  }
+}

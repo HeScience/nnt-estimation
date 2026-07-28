@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-02-25T23:58:28.184198+00:00",
+  "model_confidence_only": {
+    "n": 2356,
+    "r_squared": 0.031483002654897896,
+    "adj_r_squared": 0.03107156807658651,
+    "confidence_coef": -0.24591999956594024,
+    "confidence_pvalue": 4.070854277957158e-18
+  },
+  "model_confidence_tier": {
+    "n": 2356,
+    "r_squared": 0.037114370548222975,
+    "adj_r_squared": 0.036295938223997126,
+    "confidence_coef": -0.23389926809833783,
+    "confidence_pvalue": 1.9206507446380058e-16,
+    "tier_coef": 0.10706214341885237,
+    "tier_pvalue": 0.0002123689410057117
+  },
+  "partial_r2_confidence_after_tier": 0.028360494491873743,
+  "model_full": {
+    "n": 2356,
+    "r_squared": 0.03997981658717131,
+    "adj_r_squared": 0.03875530104710401,
+    "confidence_coef": -0.24234119247221966,
+    "confidence_pvalue": 2.3118525227469547e-17,
+    "tier_coef": 0.11556299284245666,
+    "tier_pvalue": 6.962456539616669e-05,
+    "log_pubmed_hits_coef": 0.01788032022447054,
+    "log_pubmed_hits_pvalue": 0.008113497157454288
+  },
+  "partial_r2_confidence_after_tier_and_hits": 0.030096405472594775
+}

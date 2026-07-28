@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-04-11T00:00:00+00:00",
+  "scale": "signed ARR estimates",
+  "n_subjects": 563,
+  "n_raters": 4,
+  "models_used": [
+    "claude-opus-4-6",
+    "claude-sonnet-4-6",
+    "o3-mini",
+    "gpt-4o"
+  ],
+  "icc_2_1": {
+    "value": 0.6652117567669371,
+    "ci_95": [
+      0.6343932518246956,
+      0.701592003633424
+    ],
+    "description": "ICC(2,1) - single measures, two-way random, signed ARR estimates",
+    "f_stat": 9.069348654193902,
+    "f_p_value": 0.0
+  },
+  "icc_2_k": {
+    "value": 0.8882413201125633,
+    "ci_95_note": "derived from ICC(2,1) CI via Spearman-Brown",
+    "description": "ICC(2,4) - average of 4 measures, two-way random, signed ARR estimates",
+    "ci_95": [
+      0.8740667891866031,
+      0.9038874317120067
+    ]
+  },
+  "anova_table": {
+    "BMS": 0.03940495600053131,
+    "JMS": 0.041738841231528136,
+    "EMS": 0.004344849614124101,
+    "SS_subjects": 22.145585272298597,
+    "SS_raters": 0.12521652369458441,
+    "SS_error": 7.325416449413234,
+    "SS_total": 29.596218245406416,
+    "df_subjects": 562,
+    "df_raters": 3,
+    "df_error": 1686
+  },
+  "icc_on_arr_diff": {
+    "value": 0.8518434902919795,
+    "ci_95": [
+      0.8356861539753928,
+      0.8708274465842081
+    ],
+    "description": "ICC(2,1) on signed ARR differences (agreement on errors)"
+  }
+}

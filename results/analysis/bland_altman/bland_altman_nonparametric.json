@@ -1,0 +1,180 @@
+{
+  "per_model": {
+    "claude-opus-4-6": {
+      "n": 576,
+      "median": 0.0,
+      "iqr": 1.0618646144866943,
+      "nonparametric_loa_95": {
+        "lower": -2.3794018626213074,
+        "upper": 2.883325219154358
+      },
+      "nonparametric_loa_90": {
+        "lower": -1.6094379425048828,
+        "upper": 2.328922152519226
+      },
+      "nonparametric_loa_50": {
+        "lower": -0.46402764320373535,
+        "upper": 0.597836971282959
+      },
+      "mult_nonparametric_loa_95": {
+        "lower": 0.09260595202930567,
+        "upper": 17.873608138207814
+      },
+      "empirical_coverage_of_parametric_95_loa": 0.9288194444444444,
+      "shapiro_wilk_stat": 0.9145085375270834,
+      "shapiro_wilk_p": 1.6653079091094513e-17,
+      "normality_rejected_at_05": true
+    },
+    "claude-sonnet-4-6": {
+      "n": 576,
+      "median": 0.0,
+      "iqr": 1.0341418087482452,
+      "nonparametric_loa_95": {
+        "lower": -2.38886421918869,
+        "upper": 2.930725336074829
+      },
+      "nonparametric_loa_90": {
+        "lower": -1.685222864151001,
+        "upper": 2.1997371912002563
+      },
+      "nonparametric_loa_50": {
+        "lower": -0.4872500002384186,
+        "upper": 0.5468918085098267
+      },
+      "mult_nonparametric_loa_95": {
+        "lower": 0.09173381423763777,
+        "upper": 18.741219250279055
+      },
+      "empirical_coverage_of_parametric_95_loa": 0.9357638888888888,
+      "shapiro_wilk_stat": 0.9001812818652422,
+      "shapiro_wilk_p": 6.304806629407645e-19,
+      "normality_rejected_at_05": true
+    },
+    "gemini-2.5-flash": {
+      "n": 42,
+      "median": -0.3850541114807129,
+      "iqr": 0.746369481086731,
+      "nonparametric_loa_95": {
+        "lower": -1.8970197975635528,
+        "upper": 1.0426300406455997
+      },
+      "nonparametric_loa_90": {
+        "lower": -1.8924296021461486,
+        "upper": 0.7586903929710386
+      },
+      "nonparametric_loa_50": {
+        "lower": -0.8472979068756104,
+        "upper": -0.1009284257888794
+      },
+      "mult_nonparametric_loa_95": {
+        "lower": 0.1500150288511869,
+        "upper": 2.8366677636865156
+      },
+      "empirical_coverage_of_parametric_95_loa": 0.8809523809523809,
+      "shapiro_wilk_stat": 0.8724087413463141,
+      "shapiro_wilk_p": 0.00023735394172753709,
+      "normality_rejected_at_05": true
+    },
+    "gemini-2.5-pro": {
+      "n": 23,
+      "median": -0.5108256340026855,
+      "iqr": 0.9708154201507568,
+      "nonparametric_loa_95": {
+        "lower": -2.450041615962982,
+        "upper": 6.190719008445738
+      },
+      "nonparametric_loa_90": {
+        "lower": -2.0059600830078126,
+        "upper": 4.665114545822137
+      },
+      "nonparametric_loa_50": {
+        "lower": -0.8109302520751953,
+        "upper": 0.15988516807556152
+      },
+      "mult_nonparametric_loa_95": {
+        "lower": 0.08628999538339356,
+        "upper": 488.196997816925
+      },
+      "empirical_coverage_of_parametric_95_loa": 0.9130434782608695,
+      "shapiro_wilk_stat": 0.6640459653210746,
+      "shapiro_wilk_p": 4.949790769647339e-06,
+      "normality_rejected_at_05": true
+    },
+    "gpt-4o": {
+      "n": 563,
+      "median": 0.0,
+      "iqr": 1.0498220920562744,
+      "nonparametric_loa_95": {
+        "lower": -2.425420832633972,
+        "upper": 2.1202635765075684
+      },
+      "nonparametric_loa_90": {
+        "lower": -1.9135336875915527,
+        "upper": 1.8004146814346298
+      },
+      "nonparametric_loa_50": {
+        "lower": -0.470003604888916,
+        "upper": 0.5798184871673584
+      },
+      "mult_nonparametric_loa_95": {
+        "lower": 0.08844089239584514,
+        "upper": 8.333333669228985
+      },
+      "empirical_coverage_of_parametric_95_loa": 0.9378330373001776,
+      "shapiro_wilk_stat": 0.9528259741986072,
+      "shapiro_wilk_p": 1.9725847793771744e-12,
+      "normality_rejected_at_05": true
+    },
+    "o3-mini": {
+      "n": 576,
+      "median": 0.10536050796508789,
+      "iqr": 1.0885450839996338,
+      "nonparametric_loa_95": {
+        "lower": -1.9287051558494568,
+        "upper": 2.70805025100708
+      },
+      "nonparametric_loa_90": {
+        "lower": -1.5502855777740479,
+        "upper": 2.0550021529197693
+      },
+      "nonparametric_loa_50": {
+        "lower": -0.3953979015350342,
+        "upper": 0.6931471824645996
+      },
+      "mult_nonparametric_loa_95": {
+        "lower": 0.1453362645112137,
+        "upper": 15.000000748573068
+      },
+      "empirical_coverage_of_parametric_95_loa": 0.9270833333333334,
+      "shapiro_wilk_stat": 0.9455195948707608,
+      "shapiro_wilk_p": 1.0335867400267074e-13,
+      "normality_rejected_at_05": true
+    }
+  },
+  "pooled": {
+    "n": 2356,
+    "median": 0.0,
+    "iqr": 1.067840576171875,
+    "nonparametric_loa_95": {
+      "lower": -2.3648833632469177,
+      "upper": 2.7770763635635376
+    },
+    "nonparametric_loa_90": {
+      "lower": -1.7144984006881714,
+      "upper": 2.0840288400650024
+    },
+    "nonparametric_loa_50": {
+      "lower": -0.470003604888916,
+      "upper": 0.597836971282959
+    },
+    "mult_nonparametric_loa_95": {
+      "lower": 0.09396025894890273,
+      "upper": 16.071963613851324
+    },
+    "empirical_coverage_of_parametric_95_loa": 0.934634974533107,
+    "shapiro_wilk_stat": 0.9235091134566332,
+    "shapiro_wilk_p": 4.908879557959368e-33,
+    "normality_rejected_at_05": true
+  },
+  "timestamp": "2026-02-25T23:58:24.156082+00:00"
+}

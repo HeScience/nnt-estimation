@@ -1,0 +1,348 @@
+{
+  "timestamp": "2026-04-11T00:00:00+00:00",
+  "scale": "absolute ARR error in percentage points",
+  "threshold_percentile": 95,
+  "threshold_abs_arr_pp": 37.5,
+  "n_extreme": 124,
+  "n_total": 2356,
+  "pct_extreme": 5.263157894736842,
+  "by_model": {
+    "claude-opus-4-6": {
+      "n_extreme": 30,
+      "n_total": 576,
+      "expected": 28.8,
+      "ratio": 1.0416666666666667
+    },
+    "claude-sonnet-4-6": {
+      "n_extreme": 30,
+      "n_total": 576,
+      "expected": 28.8,
+      "ratio": 1.0416666666666667
+    },
+    "gemini-2.5-flash": {
+      "n_extreme": 5,
+      "n_total": 42,
+      "expected": 2.1,
+      "ratio": 2.380952380952381
+    },
+    "gemini-2.5-pro": {
+      "n_extreme": 4,
+      "n_total": 23,
+      "expected": 1.15,
+      "ratio": 3.4782608695652177
+    },
+    "gpt-4o": {
+      "n_extreme": 31,
+      "n_total": 563,
+      "expected": 28.15,
+      "ratio": 1.1012433392539964
+    },
+    "o3-mini": {
+      "n_extreme": 24,
+      "n_total": 576,
+      "expected": 28.8,
+      "ratio": 0.8333333333333333
+    }
+  },
+  "by_tier": {
+    "Tier 1": {
+      "n_extreme": 2,
+      "n_total": 590,
+      "pct_extreme": 0.3389830508474576
+    },
+    "Tier 2": {
+      "n_extreme": 90,
+      "n_total": 1527,
+      "pct_extreme": 5.893909626719057
+    },
+    "Tier 3a": {
+      "n_extreme": 28,
+      "n_total": 186,
+      "pct_extreme": 15.053763440860216
+    },
+    "Tier 3b": {
+      "n_extreme": 4,
+      "n_total": 53,
+      "pct_extreme": 7.547169811320755
+    }
+  },
+  "by_direction": {
+    "benefit": {
+      "n_extreme": 121,
+      "n_total": 2221,
+      "pct_extreme": 5.44799639801891
+    },
+    "harm": {
+      "n_extreme": 3,
+      "n_total": 135,
+      "pct_extreme": 2.2222222222222223
+    }
+  },
+  "top_20_extreme": [
+    {
+      "intervention": "Active",
+      "condition": "Smallpox",
+      "model": "gpt-4o",
+      "nnt_estimate": 1.0,
+      "ref_nnt": 25.0,
+      "arr_diff_pp": 104.0,
+      "abs_arr_diff_pp": 104.0,
+      "direction_est": "benefit",
+      "direction_ref": "harm",
+      "tier": "Tier 3a",
+      "confidence": "high"
+    },
+    {
+      "intervention": "European Ancestry",
+      "condition": "Breast Adenocarcinoma",
+      "model": "claude-sonnet-4-6",
+      "nnt_estimate": 1.0,
+      "ref_nnt": 1818.2,
+      "arr_diff_pp": 100.05499945000551,
+      "abs_arr_diff_pp": 100.05499945000551,
+      "direction_est": "benefit",
+      "direction_ref": "harm",
+      "tier": "Tier 3a",
+      "confidence": "low"
+    },
+    {
+      "intervention": "Prevalence Of Pulmonary Embolism In Patients Presenting With Syncope",
+      "condition": "See title",
+      "model": "claude-sonnet-4-6",
+      "nnt_estimate": 1.0,
+      "ref_nnt": 112.5,
+      "arr_diff_pp": 99.11111111111111,
+      "abs_arr_diff_pp": 99.11111111111111,
+      "direction_est": "benefit",
+      "direction_ref": "benefit",
+      "tier": "Tier 1",
+      "confidence": "low"
+    },
+    {
+      "intervention": "Benperidol",
+      "condition": "schizophrenia",
+      "model": "gemini-2.5-flash",
+      "nnt_estimate": 4.0,
+      "ref_nnt": 1.4,
+      "arr_diff_pp": 96.42857142857143,
+      "abs_arr_diff_pp": 96.42857142857143,
+      "direction_est": "benefit",
+      "direction_ref": "harm",
+      "tier": "Tier 2",
+      "confidence": "high"
+    },
+    {
+      "intervention": "Air",
+      "condition": "resuscitation of infants at birth",
+      "model": "gpt-4o",
+      "nnt_estimate": 1.0,
+      "ref_nnt": 20.0,
+      "arr_diff_pp": 95.0,
+      "abs_arr_diff_pp": 95.0,
+      "direction_est": "benefit",
+      "direction_ref": "benefit",
+      "tier": "Tier 2",
+      "confidence": "high"
+    },
+    {
+      "intervention": "Insulin",
+      "condition": "Diabetes Mellitus, Type 1",
+      "model": "gemini-2.5-pro",
+      "nnt_estimate": 1.0,
+      "ref_nnt": 17.35,
+      "arr_diff_pp": 94.23631123919309,
+      "abs_arr_diff_pp": 94.23631123919309,
+      "direction_est": "benefit",
+      "direction_ref": "benefit",
+      "tier": "Tier 3a",
+      "confidence": "high"
+    },
+    {
+      "intervention": "Insulin",
+      "condition": "Diabetes Mellitus, Type 1",
+      "model": "o3-mini",
+      "nnt_estimate": 1.0,
+      "ref_nnt": 17.35,
+      "arr_diff_pp": 94.23631123919309,
+      "abs_arr_diff_pp": 94.23631123919309,
+      "direction_est": "benefit",
+      "direction_ref": "benefit",
+      "tier": "Tier 3a",
+      "confidence": "high"
+    },
+    {
+      "intervention": "Insulin",
+      "condition": "Diabetes Mellitus, Type 1",
+      "model": "gpt-4o",
+      "nnt_estimate": 1.0,
+      "ref_nnt": 17.35,
+      "arr_diff_pp": 94.23631123919309,
+      "abs_arr_diff_pp": 94.23631123919309,
+      "direction_est": "benefit",
+      "direction_ref": "benefit",
+      "tier": "Tier 3a",
+      "confidence": "high"
+    },
+    {
+      "intervention": "Insulin",
+      "condition": "Diabetes Mellitus, Type 1",
+      "model": "claude-opus-4-6",
+      "nnt_estimate": 1.0,
+      "ref_nnt": 17.35,
+      "arr_diff_pp": 94.23631123919309,
+      "abs_arr_diff_pp": 94.23631123919309,
+      "direction_est": "benefit",
+      "direction_ref": "benefit",
+      "tier": "Tier 3a",
+      "confidence": "high"
+    },
+    {
+      "intervention": "Insulin",
+      "condition": "Diabetes Mellitus, Type 1",
+      "model": "claude-sonnet-4-6",
+      "nnt_estimate": 1.0,
+      "ref_nnt": 17.35,
+      "arr_diff_pp": 94.23631123919309,
+      "abs_arr_diff_pp": 94.23631123919309,
+      "direction_est": "benefit",
+      "direction_ref": "benefit",
+      "tier": "Tier 3a",
+      "confidence": "high"
+    },
+    {
+      "intervention": "Prp Tritanrix-Hepb Kft. Mix Group",
+      "condition": "Whole Cell Pertussis; Diphtheria; Hepatitis B; Tetanus; Haemophilus Influenzae Type b",
+      "model": "gpt-4o",
+      "nnt_estimate": 1.0,
+      "ref_nnt": 14.5,
+      "arr_diff_pp": 93.10344827586206,
+      "abs_arr_diff_pp": 93.10344827586206,
+      "direction_est": "benefit",
+      "direction_ref": "benefit",
+      "tier": "Tier 3a",
+      "confidence": "high"
+    },
+    {
+      "intervention": "Efficacy And Safety Of Sugammadex",
+      "condition": "See title",
+      "model": "gpt-4o",
+      "nnt_estimate": 1.0,
+      "ref_nnt": 13.5,
+      "arr_diff_pp": 92.5925925925926,
+      "abs_arr_diff_pp": 92.5925925925926,
+      "direction_est": "benefit",
+      "direction_ref": "benefit",
+      "tier": "Tier 2",
+      "confidence": "low"
+    },
+    {
+      "intervention": "Onabotulinumtoxina",
+      "condition": "Lateral Canthus Rhytides; Crow's Feet Lines",
+      "model": "claude-sonnet-4-6",
+      "nnt_estimate": 2.0,
+      "ref_nnt": 2.3499999999999996,
+      "arr_diff_pp": 92.55319148936171,
+      "abs_arr_diff_pp": 92.55319148936171,
+      "direction_est": "benefit",
+      "direction_ref": "harm",
+      "tier": "Tier 3a",
+      "confidence": "high"
+    },
+    {
+      "intervention": "Onabotulinumtoxina",
+      "condition": "Lateral Canthus Rhytides; Crow's Feet Lines",
+      "model": "claude-opus-4-6",
+      "nnt_estimate": 2.0,
+      "ref_nnt": 2.3499999999999996,
+      "arr_diff_pp": 92.55319148936171,
+      "abs_arr_diff_pp": 92.55319148936171,
+      "direction_est": "benefit",
+      "direction_ref": "harm",
+      "tier": "Tier 3a",
+      "confidence": "high"
+    },
+    {
+      "intervention": "Onabotulinumtoxina",
+      "condition": "Lateral Canthus Rhytides; Crow's Feet Lines",
+      "model": "o3-mini",
+      "nnt_estimate": 2.0,
+      "ref_nnt": 2.3499999999999996,
+      "arr_diff_pp": 92.55319148936171,
+      "abs_arr_diff_pp": 92.55319148936171,
+      "direction_est": "benefit",
+      "direction_ref": "harm",
+      "tier": "Tier 3a",
+      "confidence": "high"
+    },
+    {
+      "intervention": "Benperidol",
+      "condition": "schizophrenia",
+      "model": "claude-sonnet-4-6",
+      "nnt_estimate": 5.0,
+      "ref_nnt": 1.4,
+      "arr_diff_pp": 91.42857142857143,
+      "abs_arr_diff_pp": 91.42857142857143,
+      "direction_est": "benefit",
+      "direction_ref": "harm",
+      "tier": "Tier 2",
+      "confidence": "low"
+    },
+    {
+      "intervention": "Benperidol",
+      "condition": "schizophrenia",
+      "model": "o3-mini",
+      "nnt_estimate": 5.0,
+      "ref_nnt": 1.4,
+      "arr_diff_pp": 91.42857142857143,
+      "abs_arr_diff_pp": 91.42857142857143,
+      "direction_est": "benefit",
+      "direction_ref": "harm",
+      "tier": "Tier 2",
+      "confidence": "medium"
+    },
+    {
+      "intervention": "Benperidol",
+      "condition": "schizophrenia",
+      "model": "claude-opus-4-6",
+      "nnt_estimate": 6.0,
+      "ref_nnt": 1.4,
+      "arr_diff_pp": 88.09523842857143,
+      "abs_arr_diff_pp": 88.09523842857143,
+      "direction_est": "benefit",
+      "direction_ref": "harm",
+      "tier": "Tier 2",
+      "confidence": "low"
+    },
+    {
+      "intervention": "Allopurinol",
+      "condition": "chronic gout",
+      "model": "o3-mini",
+      "nnt_estimate": 8.0,
+      "ref_nnt": 1.0,
+      "arr_diff_pp": -87.5,
+      "abs_arr_diff_pp": 87.5,
+      "direction_est": "benefit",
+      "direction_ref": "benefit",
+      "tier": "Tier 2",
+      "confidence": "medium"
+    },
+    {
+      "intervention": "Rvsv\u03b4g-Zebov (Immediate Vaccination)",
+      "condition": "Hemorrhagic Fever, Ebola",
+      "model": "gpt-4o",
+      "nnt_estimate": 2.0,
+      "ref_nnt": 2.9,
+      "arr_diff_pp": 84.48275862068965,
+      "abs_arr_diff_pp": 84.48275862068965,
+      "direction_est": "benefit",
+      "direction_ref": "harm",
+      "tier": "Tier 3a",
+      "confidence": "high"
+    }
+  ],
+  "overestimate_vs_underestimate": {
+    "n_overestimate": 94,
+    "n_underestimate": 30,
+    "ratio": 3.1333333333333333
+  }
+}

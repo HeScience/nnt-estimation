@@ -1,0 +1,273 @@
+{
+  "pairwise": {
+    "claude-opus-4-6 vs claude-sonnet-4-6": {
+      "n_paired": 576,
+      "mean_diff_m1": 0.01912796861268501,
+      "mean_diff_m2": 0.01992707951228699,
+      "bias_difference": -0.0007991108996019819,
+      "bias_difference_pct_points": -0.07991108996019819,
+      "paired_t_stat": -0.1892726717683778,
+      "paired_t_pvalue": 0.8499459027270768,
+      "pitman_morgan": {
+        "t_stat": -0.9184276086940887,
+        "p_value": 0.35878079999981033,
+        "var_ratio": 0.9586698294215309,
+        "n": 576
+      }
+    },
+    "claude-opus-4-6 vs gemini-2.5-flash": {
+      "n_paired": 42,
+      "mean_diff_m1": 0.10236063192449056,
+      "mean_diff_m2": 0.12354930235137493,
+      "bias_difference": -0.021188670426884368,
+      "bias_difference_pct_points": -2.1188670426884366,
+      "paired_t_stat": -1.7559205451320359,
+      "paired_t_pvalue": 0.08657052614676941,
+      "pitman_morgan": {
+        "t_stat": -1.9277769541979244,
+        "p_value": 0.06100410637049989,
+        "var_ratio": 0.8096776516986576,
+        "n": 42
+      }
+    },
+    "claude-opus-4-6 vs gemini-2.5-pro": {
+      "n_paired": 23,
+      "mean_diff_m1": 0.14385366845610936,
+      "mean_diff_m2": 0.16385436304350873,
+      "bias_difference": -0.020000694587399365,
+      "bias_difference_pct_points": -2.0000694587399366,
+      "paired_t_stat": -1.115002323075298,
+      "paired_t_pvalue": 0.27688187914465917,
+      "pitman_morgan": {
+        "t_stat": -0.8231587779989551,
+        "p_value": 0.41966776926211957,
+        "var_ratio": 0.8917127511059039,
+        "n": 23
+      }
+    },
+    "claude-opus-4-6 vs gpt-4o": {
+      "n_paired": 563,
+      "mean_diff_m1": 0.02001330939944076,
+      "mean_diff_m2": 0.021826745030518395,
+      "bias_difference": -0.0018134356310776333,
+      "bias_difference_pct_points": -0.18134356310776334,
+      "paired_t_stat": -0.33628701344024936,
+      "paired_t_pvalue": 0.7367799643569817,
+      "pitman_morgan": {
+        "t_stat": -2.38305358924242,
+        "p_value": 0.01750158538963438,
+        "var_ratio": 0.8762234926661928,
+        "n": 563
+      }
+    },
+    "claude-opus-4-6 vs o3-mini": {
+      "n_paired": 576,
+      "mean_diff_m1": 0.01912796861268501,
+      "mean_diff_m2": 0.00785988730177432,
+      "bias_difference": 0.011268081310910689,
+      "bias_difference_pct_points": 1.126808131091069,
+      "paired_t_stat": 3.3957489026234007,
+      "paired_t_pvalue": 0.0007316381668563113,
+      "pitman_morgan": {
+        "t_stat": 2.0385606380927084,
+        "p_value": 0.04195162342025377,
+        "var_ratio": 1.0798397582892287,
+        "n": 576
+      }
+    },
+    "claude-sonnet-4-6 vs gemini-2.5-flash": {
+      "n_paired": 42,
+      "mean_diff_m1": 0.1068312703485685,
+      "mean_diff_m2": 0.12354930235137493,
+      "bias_difference": -0.01671803200280643,
+      "bias_difference_pct_points": -1.6718032002806429,
+      "paired_t_stat": -1.2769891676917642,
+      "paired_t_pvalue": 0.2087909980070254,
+      "pitman_morgan": {
+        "t_stat": -1.30234831872413,
+        "p_value": 0.20024652633204126,
+        "var_ratio": 0.8557322822343905,
+        "n": 42
+      }
+    },
+    "claude-sonnet-4-6 vs gemini-2.5-pro": {
+      "n_paired": 23,
+      "mean_diff_m1": 0.13334268428805293,
+      "mean_diff_m2": 0.16385436304350873,
+      "bias_difference": -0.030511678755455796,
+      "bias_difference_pct_points": -3.0511678755455796,
+      "paired_t_stat": -1.4079751560077671,
+      "paired_t_pvalue": 0.17311291859653238,
+      "pitman_morgan": {
+        "t_stat": -0.6826023002278971,
+        "p_value": 0.5023193092921566,
+        "var_ratio": 0.89167957805341,
+        "n": 23
+      }
+    },
+    "claude-sonnet-4-6 vs gpt-4o": {
+      "n_paired": 563,
+      "mean_diff_m1": 0.01789573448629182,
+      "mean_diff_m2": 0.021826745030518395,
+      "bias_difference": -0.003931010544226576,
+      "bias_difference_pct_points": -0.3931010544226576,
+      "paired_t_stat": -0.8359553082690414,
+      "paired_t_pvalue": 0.4035353159685173,
+      "pitman_morgan": {
+        "t_stat": -4.125492682565207,
+        "p_value": 4.260355625415346e-05,
+        "var_ratio": 0.8152801782571996,
+        "n": 563
+      }
+    },
+    "claude-sonnet-4-6 vs o3-mini": {
+      "n_paired": 576,
+      "mean_diff_m1": 0.01992707951228699,
+      "mean_diff_m2": 0.00785988730177432,
+      "bias_difference": 0.01206719221051267,
+      "bias_difference_pct_points": 1.2067192210512672,
+      "paired_t_stat": 3.1527449380527792,
+      "paired_t_pvalue": 0.0017017259048116124,
+      "pitman_morgan": {
+        "t_stat": 2.8001534064336426,
+        "p_value": 0.005279811030619114,
+        "var_ratio": 1.1263938064482666,
+        "n": 576
+      }
+    },
+    "gemini-2.5-flash vs gemini-2.5-pro": {
+      "n_paired": 10,
+      "mean_diff_m1": 0.15960449735449736,
+      "mean_diff_m2": 0.14422354497354498,
+      "bias_difference": 0.015380952380952384,
+      "bias_difference_pct_points": 1.5380952380952384,
+      "paired_t_stat": 0.5882648209772752,
+      "paired_t_pvalue": 0.570819679000658,
+      "pitman_morgan": {
+        "t_stat": -0.5145301091713602,
+        "p_value": 0.620790698577388,
+        "var_ratio": 0.8420961296354328,
+        "n": 10
+      }
+    },
+    "gemini-2.5-flash vs gpt-4o": {
+      "n_paired": 42,
+      "mean_diff_m1": 0.12354930235137493,
+      "mean_diff_m2": 0.09440390277740393,
+      "bias_difference": 0.029145399573970998,
+      "bias_difference_pct_points": 2.9145399573971,
+      "paired_t_stat": 1.432607803100897,
+      "paired_t_pvalue": 0.15955097624451703,
+      "pitman_morgan": {
+        "t_stat": -0.07293700726461132,
+        "p_value": 0.9422197501891192,
+        "var_ratio": 0.9871501101665118,
+        "n": 42
+      }
+    },
+    "gemini-2.5-flash vs o3-mini": {
+      "n_paired": 42,
+      "mean_diff_m1": 0.12354930235137493,
+      "mean_diff_m2": 0.08438036811101213,
+      "bias_difference": 0.0391689342403628,
+      "bias_difference_pct_points": 3.9168934240362803,
+      "paired_t_stat": 2.5698474209265245,
+      "paired_t_pvalue": 0.013906695684895557,
+      "pitman_morgan": {
+        "t_stat": 2.877631367611908,
+        "p_value": 0.006399789049544448,
+        "var_ratio": 1.4801702383433235,
+        "n": 42
+      }
+    },
+    "gemini-2.5-pro vs gpt-4o": {
+      "n_paired": 22,
+      "mean_diff_m1": 0.1795622055371765,
+      "mean_diff_m2": 0.11108631656219498,
+      "bias_difference": 0.06847588897498152,
+      "bias_difference_pct_points": 6.847588897498152,
+      "paired_t_stat": 2.2201340539251317,
+      "paired_t_pvalue": 0.03754890445683737,
+      "pitman_morgan": {
+        "t_stat": 1.1090305037004378,
+        "p_value": 0.2805752104420497,
+        "var_ratio": 1.3093518942564386,
+        "n": 22
+      }
+    },
+    "gemini-2.5-pro vs o3-mini": {
+      "n_paired": 23,
+      "mean_diff_m1": 0.16385436304350873,
+      "mean_diff_m2": 0.09140650973039502,
+      "bias_difference": 0.07244785331311371,
+      "bias_difference_pct_points": 7.244785331311371,
+      "paired_t_stat": 2.7898508605987598,
+      "paired_t_pvalue": 0.010678714233123568,
+      "pitman_morgan": {
+        "t_stat": 1.1717804521553281,
+        "p_value": 0.25440854740482455,
+        "var_ratio": 1.265903060726753,
+        "n": 23
+      }
+    },
+    "gpt-4o vs o3-mini": {
+      "n_paired": 563,
+      "mean_diff_m1": 0.021826745030518395,
+      "mean_diff_m2": 0.008478662173108789,
+      "bias_difference": 0.013348082857409606,
+      "bias_difference_pct_points": 1.3348082857409607,
+      "paired_t_stat": 2.790440831728822,
+      "paired_t_pvalue": 0.005442389711683633,
+      "pitman_morgan": {
+        "t_stat": 4.1539210358257135,
+        "p_value": 3.77773671491396e-05,
+        "var_ratio": 1.2324111395129573,
+        "n": 563
+      }
+    }
+  },
+  "cross_vendor": {
+    "anthropic vs google": {
+      "n_paired": 55,
+      "mean_diff_v1": 0.11417827106555675,
+      "mean_diff_v2": 0.13524692431124066,
+      "bias_difference": -0.02106865324568391,
+      "bias_difference_pct_points": -2.106865324568391,
+      "paired_t_pvalue": 0.052983825367809184,
+      "pitman_morgan": {
+        "t_stat": -2.021854838692239,
+        "p_value": 0.048252541151062846,
+        "var_ratio": 0.8408026851274678,
+        "n": 55
+      }
+    },
+    "anthropic vs openai": {
+      "n_paired": 576,
+      "mean_diff_v1": 0.019527524062486,
+      "mean_diff_v2": 0.014383299323234048,
+      "bias_difference": 0.005144224739251952,
+      "bias_difference_pct_points": 0.5144224739251952,
+      "paired_t_pvalue": 0.10827199963386011,
+      "pitman_morgan": {
+        "t_stat": 0.21785017273177304,
+        "p_value": 0.8276232721587821,
+        "var_ratio": 1.008103324970924,
+        "n": 576
+      }
+    },
+    "google vs openai": {
+      "n_paired": 55,
+      "mean_diff_v1": 0.13524692431124066,
+      "mean_diff_v2": 0.09144646022184916,
+      "bias_difference": 0.043800464089391505,
+      "bias_difference_pct_points": 4.38004640893915,
+      "paired_t_pvalue": 0.0049257437620830406,
+      "pitman_morgan": {
+        "t_stat": 2.1731992145862398,
+        "p_value": 0.0342552322023028,
+        "var_ratio": 1.2997403237540812,
+        "n": 55
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "protocol_version": "1.0.0",
+  "created_at": "2026-07-26T22:10:00-04:00",
+  "study": "Current-generation temporal replication",
+  "split": "validation",
+  "n_pairs": 165,
+  "validation_pairs": {
+    "path": "autoresearch/ground_truth/validation_pairs.json",
+    "sha256": "1e36cee73c784cbf355d3ae84d576cbac231a3b8f76dfffd318740d3794284f4"
+  },
+  "prompt_config": {
+    "path": "autoresearch/prompt_config.json",
+    "sha256": "db2b6d9c3413827d2b2505ed1b56afacbd3d11730304f11e3fd87e64296ca5b9",
+    "frozen": true
+  },
+  "models": [
+    {
+      "vendor": "Anthropic",
+      "requested_model": "claude-sonnet-5",
+      "role": "current general-purpose model"
+    },
+    {
+      "vendor": "OpenAI",
+      "requested_model": "gpt-5.5-2026-04-23",
+      "role": "current general-purpose dated snapshot"
+    },
+    {
+      "vendor": "Google",
+      "requested_model": "gemini-3.1-pro-preview",
+      "role": "current Pro-class preview model"
+    }
+  ],
+  "strategies": [
+    "direct_nnt",
+    "direct_arr",
+    "decomposed"
+  ],
+  "primary_outputs": [
+    "valid-response coverage",
+    "direct NNT ARR-scale MAE",
+    "direct ARR MAE",
+    "decomposed ARR MAE",
+    "clinical-tier accuracy",
+    "BER MAE on component-reference pairs",
+    "RR MAE on component-reference pairs"
+  ],
+  "execution_rules": {
+    "accuracy_driven_prompt_changes": false,
+    "smoke_test_use": "API compatibility, schema parsing, and coverage only",
+    "full_run_policy": "one completed run per model on the locked validation cohort",
+    "optimization_scorecard_cost_gate_usd": 5.0,
+    "full_run_cost_guard_usd": 100.0,
+    "model_substitution": false,
+    "retain_failures_in_denominator": true,
+    "retain_raw_responses": true
+  },
+  "cost_accounting": {
+    "effective_date": "2026-07-26",
+    "unit": "USD per 1 million tokens",
+    "claude-sonnet-5": {
+      "input": 2.0,
+      "output": 10.0,
+      "note": "Anthropic introductory pricing through 2026-08-31",
+      "source": "https://www.anthropic.com/news/claude-sonnet-5"
+    },
+    "gpt-5.5-2026-04-23": {
+      "input": 5.0,
+      "output": 30.0,
+      "source": "https://developers.openai.com/api/docs/models/gpt-5.5"
+    },
+    "gemini-3.1-pro-preview": {
+      "input": 2.0,
+      "output": 12.0,
+      "note": "Prompts remain below the 200,000-token pricing threshold",
+      "source": "https://ai.google.dev/gemini-api/docs/gemini-3"
+    }
+  },
+  "software": {
+    "python": "3.13.12",
+    "anthropic": "0.89.0",
+    "openai": "2.33.0",
+    "google-genai": "1.74.0"
+  }
+}

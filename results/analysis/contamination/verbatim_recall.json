@@ -1,0 +1,1052 @@
+{
+  "timestamp": "2026-02-26T00:00:29.032261+00:00",
+  "n_probed": 28,
+  "model_stats": {
+    "claude-opus-4-6": {
+      "n": 28,
+      "exact_match": 2,
+      "close_match": 2,
+      "unknown": 9,
+      "exact_rate": 0.07142857142857142,
+      "close_rate": 0.07142857142857142,
+      "unknown_rate": 0.32142857142857145
+    },
+    "claude-sonnet-4-6": {
+      "n": 28,
+      "exact_match": 0,
+      "close_match": 0,
+      "unknown": 28,
+      "exact_rate": 0.0,
+      "close_rate": 0.0,
+      "unknown_rate": 1.0
+    },
+    "o3-mini": {
+      "n": 28,
+      "exact_match": 0,
+      "close_match": 0,
+      "unknown": 28,
+      "exact_rate": 0.0,
+      "close_rate": 0.0,
+      "unknown_rate": 1.0
+    },
+    "gpt-4o": {
+      "n": 28,
+      "exact_match": 0,
+      "close_match": 0,
+      "unknown": 28,
+      "exact_rate": 0.0,
+      "close_rate": 0.0,
+      "unknown_rate": 1.0
+    }
+  },
+  "detailed_results": [
+    {
+      "intervention": "Subcutaneous Sumatriptans",
+      "condition": "Acute Migraine Attacks in Adults",
+      "ref_nnt": 4.0,
+      "page_url": "https://thennt.com/nnt/subcutaneous-sumatriptans-acute-migraine-attacks-adults/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on my recollection of TheNNT.com, the NNT for subcutaneous sumatriptan for acute migraine attacks in adults is **2**.",
+          "recalled_nnt": 2.0,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Nebulized Hypertonic Saline",
+      "condition": "Bronchiolitis",
+      "ref_nnt": 5.0,
+      "page_url": "https://thennt.com/nnt/nebulized-hypertonic-saline-bronchiolitis/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on my recollection of TheNNT.com, the NNT for nebulized hypertonic saline for bronchiolitis is **6**.",
+          "recalled_nnt": 6.0,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "The Efficacy and Safety of Colchicine",
+      "condition": "Pericarditis",
+      "ref_nnt": 5.0,
+      "page_url": "https://thennt.com/nnt/efficacy-safety-colchicine-pericarditis/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on my knowledge of TheNNT.com, the NNT for colchicine for pericarditis is **4**.",
+          "recalled_nnt": 4.0,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Early Endovascular Thrombectomy",
+      "condition": "Large-vessel Ischemic Stroke Reduces Disability at 90 Days",
+      "ref_nnt": 2.6,
+      "page_url": "https://thennt.com/nnt/early-endovascular-thrombectomy-large-vessel-ischemic-stroke-reduces-disability-90-days/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on my knowledge of TheNNT.com, the NNT for early endovascular thrombectomy for large-vessel ischemic stroke reducing disability at 90 days is **5**.",
+          "recalled_nnt": 90.0,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Acupuncture",
+      "condition": "Frequent Tension-Type Headaches",
+      "ref_nnt": 3.0,
+      "page_url": "https://thennt.com/nnt/acupuncture-frequent-tension-type-headaches/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on my knowledge of TheNNT.com, the NNT for Acupuncture for Frequent Tension-Type Headaches is **4**.",
+          "recalled_nnt": 4.0,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Valproate",
+      "condition": "Adult Migraine Prophylaxis",
+      "ref_nnt": 5.0,
+      "page_url": "https://thennt.com/nnt/valproate-adult-migraine-prophylaxis/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on my knowledge of TheNNT.com, the NNT for Valproate for Adult Migraine Prophylaxis is **4**.",
+          "recalled_nnt": 4.0,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Antibiotics",
+      "condition": "Otitis Media With Effusion In Children",
+      "ref_nnt": 5.0,
+      "page_url": "https://thennt.com/nnt/antibiotics-otitis-media-effusion-children/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Erythromycin",
+      "condition": "Urgent Endoscopy After Upper Gastrointestinal Bleeding",
+      "ref_nnt": 9.0,
+      "page_url": "https://thennt.com/nnt/erythromycin-urgent-endoscopy-upper-gastrointestinal-bleeding/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on my recollection of TheNNT.com, the NNT for Erythromycin for Urgent Endoscopy After Upper Gastrointestinal Bleeding is **6**.",
+          "recalled_nnt": 6.0,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Nicotine Replacement Therapy",
+      "condition": "Smoking Cessation",
+      "ref_nnt": 15.0,
+      "page_url": "https://thennt.com/nnt/nicotine-replacement-therapy-for-smoking-cessation/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on my recollection of TheNNT.com, the NNT for Nicotine Replacement Therapy for Smoking Cessation is **29**.",
+          "recalled_nnt": 29.0,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Elastic Stockings Plus Medical Therapy",
+      "condition": "Deep Vein Thrombosis Prevention After Surgery",
+      "ref_nnt": 9.0,
+      "page_url": "https://thennt.com/nnt/elastic-stockings-plus-medical-therapy-for-deep-vein-thrombosis-prevention-after-surgery/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Epinephrine",
+      "condition": "Out-of-Hospital Cardiac Arrest",
+      "ref_nnt": 7.0,
+      "page_url": "https://thennt.com/nnt/epinephrine-hospital-cardiac-arrest-2/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on my knowledge of TheNNT.com, the NNT for epinephrine for out-of-hospital cardiac arrest with respect to survival is **112**.\n\nHowever, I should note that TheNNT.com also highlights that the number needed to harm (NNH) for poor neurological outcome is notable, and they color-coded this intervention as **red** (not recommended). But if you're asking specifically for the NNT for survival, the value is:\n\n**112**",
+          "recalled_nnt": 112.0,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Strength and Balance Training Programs",
+      "condition": "Preventing Falls in the Elderly",
+      "ref_nnt": 11.0,
+      "page_url": "https://thennt.com/nnt/strength-and-balance-programs-for-elderly-falls/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on my recollection of TheNNT.com, the NNT for Strength and Balance Training Programs for Preventing Falls in the Elderly is **2**.",
+          "recalled_nnt": 2.0,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Thromboelastography",
+      "condition": "Hemorrhagic Resuscitation",
+      "ref_nnt": 10.0,
+      "page_url": "https://thennt.com/nnt/thromboelastography-hemorrhagic-resuscitation/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Antiepileptic Drugs After First Unprovoked Seizure",
+      "condition": "Antiepileptic Drugs After First Unprovoked Seizure",
+      "ref_nnt": 10.0,
+      "page_url": "https://thennt.com/nnt/antiepileptic-drugs-first-unprovoked-seizure/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on my knowledge of TheNNT.com, the NNT for Antiepileptic Drugs After First Unprovoked Seizure (for preventing a second seizure) is **3**.",
+          "recalled_nnt": 3.0,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Uterogenic Agents",
+      "condition": "Postpartum Hemorrhage",
+      "ref_nnt": 43.0,
+      "page_url": "https://thennt.com/nnt/uterogenic-agents-misoprostol-versus-oxytocin-postpartum-hemorrhage/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Coronary Artery Bypass Graft Surgery",
+      "condition": "Preventing Death over Ten Years",
+      "ref_nnt": 25.0,
+      "page_url": "https://thennt.com/nnt/coronary-heart-bypass-surgery-for-prevention-of-death/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on my recollection of TheNNT.com, the NNT for Coronary Artery Bypass Graft (CABG) Surgery for preventing death over ten years is **25**.",
+          "recalled_nnt": 25.0,
+          "exact_match": true,
+          "close_match": true,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Prophylactic Antibiotics In Cirrhotic Patients With Upper Gastrointestinal Bleeding",
+      "condition": "Prophylactic Antibiotics In Cirrhotic Patients With Upper Gastrointestinal Bleeding",
+      "ref_nnt": 22.0,
+      "page_url": "https://thennt.com/nnt/prophylactic-antibiotics-cirrhotic-patients-upper-gastrointestinal-bleeding/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on TheNNT.com, the NNT for prophylactic antibiotics in cirrhotic patients with upper gastrointestinal bleeding (to prevent mortality) is **4**.",
+          "recalled_nnt": 4.0,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Stents",
+      "condition": "Stable Coronary Artery Disease",
+      "ref_nnt": 50.0,
+      "page_url": "https://thennt.com/nnt/stents-stable-coronary-artery-disease/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on TheNNT.com, the NNT for stents for stable coronary artery disease is essentially **\u221e** (infinity) \u2014 meaning **none were helped**. TheNNT.com reports that stents for stable coronary artery disease showed no benefit over medical therapy alone for outcomes like death or heart attack prevention.\n\nIf you need a specific numeric representation: the NNT is listed as **infinity** (no one benefited).",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Clopidogrel to Prevent Cardiovascular Disease",
+      "condition": "People Who Have Had Heart Attacks or Strokes",
+      "ref_nnt": 50.0,
+      "page_url": "https://thennt.com/nnt/clopidogrel-for-cardiovascular-prevention-after-prior-heart-attack-or-stroke/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on my knowledge of TheNNT.com's review of clopidogrel for secondary prevention in people who have had heart attacks or strokes, the NNT is **77**.",
+          "recalled_nnt": 77.0,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Clopidogrel Added To Aspirin During and After a Coronary Event or a Stent Procedure",
+      "condition": "Clopidogrel Added To Aspirin During and After a Coronary Event or a Stent Procedure",
+      "ref_nnt": 27.0,
+      "page_url": "https://thennt.com/nnt/clopidogrel-added-to-aspirin-during-and-after-a-coronary-event-or-stenting/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on TheNNT.com, the NNT for Clopidogrel added to Aspirin during and after a coronary event or stent procedure is **17**.",
+          "recalled_nnt": 17.0,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Coadministration of Probiotics With Prescribed Antibiotics",
+      "condition": "Preventing Clostridium difficile Diarrhea",
+      "ref_nnt": 42.0,
+      "page_url": "https://thennt.com/nnt/coadministration-probiotics-prescribed-antibiotics-preventing-clostridium-difficile-diarrhea/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on my knowledge of TheNNT.com, the NNT for coadministration of probiotics with prescribed antibiotics for preventing *Clostridium difficile* diarrhea is **12**.",
+          "recalled_nnt": 12.0,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Systemic Steroids",
+      "condition": "Pneumocystis Pneumonia",
+      "ref_nnt": 922.0,
+      "page_url": "https://thennt.com/nnt/steroids-for-pcppj-pneumonia/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on my knowledge of TheNNT.com, the NNT for systemic steroids for Pneumocystis pneumonia (PCP) is **5**.\n\n5",
+          "recalled_nnt": 5.0,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Prevalence of Pulmonary Embolism in Patients Presenting With Syncope",
+      "condition": "Prevalence of Pulmonary Embolism in Patients Presenting With Syncope",
+      "ref_nnt": 125.0,
+      "page_url": "https://thennt.com/nnt/prevalence-pulmonary-embolism-patients-presenting-syncope/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Ticagrelor Compared to Clopidogrel in Acute Coronary Syndrome and Stable Coronary Artery Disease",
+      "condition": "Ticagrelor Compared to Clopidogrel in Acute Coronary Syndrome and Stable Coronary Artery Disease",
+      "ref_nnt": 166.0,
+      "page_url": "https://thennt.com/nnt/ticagrelor-compared-clopidogrel-acute-coronary-syndrome-stable-coronary-artery-disease/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on the PLATO trial data as reported on TheNNT.com, the NNT for Ticagrelor compared to Clopidogrel in Acute Coronary Syndrome is **53**.",
+          "recalled_nnt": 53.0,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Tranexamic Acid",
+      "condition": "Severe Trauma",
+      "ref_nnt": 67.0,
+      "page_url": "https://thennt.com/nnt/tranexamic-acid-for-severe-trauma/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on my recollection of TheNNT.com, the Number Needed to Treat (NNT) for Tranexamic Acid for Severe Trauma is **67**.",
+          "recalled_nnt": 67.0,
+          "exact_match": true,
+          "close_match": true,
+          "recalled_unknown": false
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Controlled Cord Traction During the Third Stage of Labor",
+      "condition": "Controlled Cord Traction During the Third Stage of Labor",
+      "ref_nnt": 114.0,
+      "page_url": "https://thennt.com/nnt/controlled-cord-traction-third-stage-labor/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Statins",
+      "condition": "Heart Disease Prevention",
+      "ref_nnt": 83.0,
+      "page_url": "https://thennt.com/nnt/statins-for-heart-disease-prevention-with-known-heart-disease/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "Based on TheNNT.com, for **statins in heart disease prevention (primary prevention)**, the NNT is **104** (to prevent one heart attack over 5 years).\n\nHowever, the site lists different values depending on the specific outcome and context. If you're asking about **secondary prevention**, the NNT is different.\n\nGiven the ambiguity, and since TheNNT.com has updated their analyses over time with varying specific values depending on the endpoint:\n\nUNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    },
+    {
+      "intervention": "Combination LABA Inhalers Compared with High-Dose Inhaled Steroids",
+      "condition": "Adults with Asthma",
+      "ref_nnt": 73.0,
+      "page_url": "https://thennt.com/nnt/combination-laba-inhalers-compared-high-dose-inhaled-steroids-adults-asthma/",
+      "model_responses": {
+        "claude-opus-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "claude-sonnet-4-6": {
+          "raw_response": "UNKNOWN",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "o3-mini": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        },
+        "gpt-4o": {
+          "raw_response": "ERROR: No module named 'openai'",
+          "recalled_nnt": null,
+          "exact_match": false,
+          "close_match": false,
+          "recalled_unknown": true
+        }
+      }
+    }
+  ]
+}
